@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (44 Games)
+## 🎮 Supported Experiences (45 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -68,27 +68,28 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 21 | **Huss Valley** | `107535308163741` | 🟢 Active |
 | 22 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
 | 23 | **Lost Currents** | `106324368467440` | 🟢 Active |
-| 24 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
-| 25 | **Movement** | `18687417158` | 🟢 Active |
-| 26 | **Murder Mystery 2** | `142823291` | 🟢 Active |
-| 27 | **Net a Fish** | `93898234979111` | 🟢 Active |
-| 28 | **NGOBROL** | `120454553075568` | 🟢 Active |
-| 29 | **Notice** | `90568084448279` | 🟢 Active |
-| 30 | **Notoriety** | `21532277` | 🟢 Active |
-| 31 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 32 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 33 | **RIVALS** | `17625359962` | 🟢 Active |
-| 34 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 35 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 36 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 37 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 38 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 39 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 40 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 41 | **Violence District** | `93978595733734` | 🟢 Active |
-| 42 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 43 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 44 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 24 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
+| 25 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
+| 26 | **Movement** | `18687417158` | 🟢 Active |
+| 27 | **Murder Mystery 2** | `142823291` | 🟢 Active |
+| 28 | **Net a Fish** | `93898234979111` | 🟢 Active |
+| 29 | **NGOBROL** | `120454553075568` | 🟢 Active |
+| 30 | **Notice** | `90568084448279` | 🟢 Active |
+| 31 | **Notoriety** | `21532277` | 🟢 Active |
+| 32 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 33 | **Revolver Arena** | `108419873026523` | 🟢 Active |
+| 34 | **RIVALS** | `17625359962` | 🟢 Active |
+| 35 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 36 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
+| 37 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 38 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 39 | **Sniper Arena** | `122446657157717` | 🟢 Active |
+| 40 | **Survive Ideas** | `77900175935766` | 🟢 Active |
+| 41 | **Tower Slap** | `72250771850707` | 🟢 Active |
+| 42 | **Violence District** | `93978595733734` | 🟢 Active |
+| 43 | **Volleyball** | `73956553001240` | 🟢 Active |
+| 44 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
+| 45 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
@@ -97,6 +98,11 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 <!-- AUTO_CHANGELOG_START -->
 
 ## 📝 Latest Changelog & Updates
+
+### v2.7.4 — Mie Gadoan Tycoon Support (OOP + Airflow UI) (2026-12-01)
+- Game Baru: Dukungan skrip khusus Mie Gadoan Tycoon (137277501859604) dengan arsitektur OOP dan Airflow UI.
+- Fitur Lengkap 1:1: Auto Farm Resto (layani meja, masak kompor/kukusan/dispenser, antar delivery, bersihkan meja), Auto Claim Quest, Layani Pelanggan Kritis (1x), Anti-Lag (8-Bit), Disable 3D Render, dan FPS Cap (5-999).
+- Registrasi GameRegistry pada loader-ori.lua untuk Place ID 137277501859604.
 
 ### v2.7.3 — Auto Translate Engine Deep Fix & Multi-Source Omni-Directional Localization (2026-11-24)
 - Perbaikan Fatal Loader i18n: Memperbaiki bug early return pada LoadI18nModule() yang sebelumnya mengembalikan proxy fallback tanpa memuat modul, kini modul i18n 12 bahasa dimuat dan diaktifkan 100%.

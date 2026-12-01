@@ -1,10 +1,8 @@
-VERSION : V2.7.3 (UNDETECTED & SECURE)
-DATE    : 11/24/2026
-STATUS  : Multi-CDN Online | 44 Games Supported
+VERSION : V2.7.4 (UNDETECTED & SECURE)
+DATE    : 12/1/2026
+STATUS  : Multi-CDN Online | 45 Games Supported
 
-[+] LATEST UPDATES (v2.7.3)
-• Perbaikan Fatal Loader i18n: Memperbaiki bug early return pada LoadI18nModule() yang sebelumnya mengembalikan proxy fallback tanpa memuat modul, kini modul i18n 12 bahasa dimuat dan diaktifkan 100%.
-• Deteksi Multi-Sumber Akurat: Memperbaiki API Geo-Region menggunakan LocalizationService:GetCountryRegionForPlayerAsync(LocalPlayer) sehingga deteksi bahasa otomatis mengenali region pemain secara tepat.
-• Kamus Omni-Directional 12 Bahasa: Indexing seluruh 12 kolom bahasa pada I18N_MAP dan penambahan entri game script (Warnetopia, Rivals, Blade Ball, Arsenal, dll).
-• Pembersih Emoji & Normalizer: Fitur normalisasi otomatis pada Translate() untuk judul dengan prefix emoji/simbol dan keterangan dalam kurung.
-• Sinkronisasi Modul Otomatis: Pipeline build kini otomatis menyinkronkan DECODE/modules/ dan aset statis ke ENCODE/.
+[+] LATEST UPDATES (v2.7.4)
+• Game Baru: Dukungan skrip khusus Mie Gadoan Tycoon (137277501859604) dengan arsitektur OOP dan Airflow UI.
+• Fitur Lengkap 1:1: Auto Farm Resto (layani meja, masak kompor/kukusan/dispenser, antar delivery, bersihkan meja), Auto Claim Quest, Layani Pelanggan Kritis (1x), Anti-Lag (8-Bit), Disable 3D Render, dan FPS Cap (5-999).
+• Registrasi GameRegistry pada loader-ori.lua untuk Place ID 137277501859604.
