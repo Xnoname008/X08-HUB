@@ -99,6 +99,13 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 ## 📝 Latest Changelog & Updates
 
+### v2.7.5 — Perbaikan Crash Loader & Mie Gadoan (Prometheus AST Safe) (2026-12-01)
+- Perbaikan Fatal: Menghilangkan error `attempt to call a nil value` saat loader dijalankan dengan memindahkan coroutine Mie Gadoan dari anonymous closure menjadi method reference (`task.spawn(self.Method, self)`).
+- Anti-Lag Aman: Scan anti-lag 8-bit dan handler `DescendantAdded` kini memakai method bernama (`AntiLagScanWorker`, `HandleWorkspaceAdded`) dengan `pcall(self.ProsesObjek8Bit, ...)`, tanpa nested closure di dalam `task.spawn`/`task.defer`.
+- Worker Loop: Loop Idle, Auto Claim Quest, dan Auto Farm dipisah menjadi `IdleWorker`, `QuestWorker`, dan `FarmWorker` yang dijalankan via `SafeSpawn(self.Method, self)`.
+- Loader Init Shield: Blok eksekusi utama loader memakai `X08Hub:RunSafeInit()` + `task.spawn(Hub.RunSafeInit, Hub)` tanpa closure anonim, dilengkapi traceback untuk diagnosis.
+- Eksekusi Modul Game: `pcall(fnToRun, self.Window, self.Airflow)` tanpa closure anonim, dan telemetry startup dikirim via `task.spawn(pcall, SendStartupTelemetry)`.
+
 ### v2.7.4 — Mie Gadoan Tycoon Support (OOP + Airflow UI) (2026-12-01)
 - Game Baru: Dukungan skrip khusus Mie Gadoan Tycoon (137277501859604) dengan arsitektur OOP dan Airflow UI.
 - Fitur Lengkap 1:1: Auto Farm Resto (layani meja, masak kompor/kukusan/dispenser, antar delivery, bersihkan meja), Auto Claim Quest, Layani Pelanggan Kritis (1x), Anti-Lag (8-Bit), Disable 3D Render, dan FPS Cap (5-999).
