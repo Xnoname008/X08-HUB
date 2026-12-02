@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (45 Games)
+## 🎮 Supported Experiences (46 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -52,44 +52,45 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 5 | **Arsenal** | `286090429` | 🟢 Active |
 | 6 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
 | 7 | **Auto Farm** | `120219252362013` | 🟢 Active |
-| 8 | **BedWars** | `6872265039` | 🟢 Active |
-| 9 | **Blox Fruits** | `2753915549` | 🟢 Active |
-| 10 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
-| 11 | **Deep Fishing** | `132239307080610` | 🟢 Active |
-| 12 | **Defusal** | `79393329652220` | 🟢 Active |
-| 13 | **Demonology** | `18199615050` | 🟢 Active |
-| 14 | **Desert Detectors** | `73010525850196` | 🟢 Active |
-| 15 | **Driving Empire** | `3351674303` | 🟢 Active |
-| 16 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
-| 17 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
-| 18 | **Farm a Fish** | `91296119701853` | 🟢 Active |
-| 19 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
-| 20 | **Hook Status** | `138363592957250` | 🟢 Active |
-| 21 | **Huss Valley** | `107535308163741` | 🟢 Active |
-| 22 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
-| 23 | **Lost Currents** | `106324368467440` | 🟢 Active |
-| 24 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
-| 25 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
-| 26 | **Movement** | `18687417158` | 🟢 Active |
-| 27 | **Murder Mystery 2** | `142823291` | 🟢 Active |
-| 28 | **Net a Fish** | `93898234979111` | 🟢 Active |
-| 29 | **NGOBROL** | `120454553075568` | 🟢 Active |
-| 30 | **Notice** | `90568084448279` | 🟢 Active |
-| 31 | **Notoriety** | `21532277` | 🟢 Active |
-| 32 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 33 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 34 | **RIVALS** | `17625359962` | 🟢 Active |
-| 35 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 36 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 37 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 38 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 39 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 40 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 41 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 42 | **Violence District** | `93978595733734` | 🟢 Active |
-| 43 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 44 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 45 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 8 | **Basketball Duels** | `134954408729617` | 🟢 Active |
+| 9 | **BedWars** | `6872265039` | 🟢 Active |
+| 10 | **Blox Fruits** | `2753915549` | 🟢 Active |
+| 11 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
+| 12 | **Deep Fishing** | `132239307080610` | 🟢 Active |
+| 13 | **Defusal** | `79393329652220` | 🟢 Active |
+| 14 | **Demonology** | `18199615050` | 🟢 Active |
+| 15 | **Desert Detectors** | `73010525850196` | 🟢 Active |
+| 16 | **Driving Empire** | `3351674303` | 🟢 Active |
+| 17 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
+| 18 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
+| 19 | **Farm a Fish** | `91296119701853` | 🟢 Active |
+| 20 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
+| 21 | **Hook Status** | `138363592957250` | 🟢 Active |
+| 22 | **Huss Valley** | `107535308163741` | 🟢 Active |
+| 23 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
+| 24 | **Lost Currents** | `106324368467440` | 🟢 Active |
+| 25 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
+| 26 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
+| 27 | **Movement** | `18687417158` | 🟢 Active |
+| 28 | **Murder Mystery 2** | `142823291` | 🟢 Active |
+| 29 | **Net a Fish** | `93898234979111` | 🟢 Active |
+| 30 | **NGOBROL** | `120454553075568` | 🟢 Active |
+| 31 | **Notice** | `90568084448279` | 🟢 Active |
+| 32 | **Notoriety** | `21532277` | 🟢 Active |
+| 33 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 34 | **Revolver Arena** | `108419873026523` | 🟢 Active |
+| 35 | **RIVALS** | `17625359962` | 🟢 Active |
+| 36 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 37 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
+| 38 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 39 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 40 | **Sniper Arena** | `122446657157717` | 🟢 Active |
+| 41 | **Survive Ideas** | `77900175935766` | 🟢 Active |
+| 42 | **Tower Slap** | `72250771850707` | 🟢 Active |
+| 43 | **Violence District** | `93978595733734` | 🟢 Active |
+| 44 | **Volleyball** | `73956553001240` | 🟢 Active |
+| 45 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
+| 46 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
