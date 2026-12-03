@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (46 Games)
+## 🎮 Supported Experiences (47 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -82,15 +82,16 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 35 | **RIVALS** | `17625359962` | 🟢 Active |
 | 36 | **Run A Farm** | `79496881832552` | 🟢 Active |
 | 37 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 38 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 39 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 40 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 41 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 42 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 43 | **Violence District** | `93978595733734` | 🟢 Active |
-| 44 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 45 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 46 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 38 | **Scanner & Anomaly Monitor** | `104950695908342` | 🟢 Active |
+| 39 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 40 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 41 | **Sniper Arena** | `122446657157717` | 🟢 Active |
+| 42 | **Survive Ideas** | `77900175935766` | 🟢 Active |
+| 43 | **Tower Slap** | `72250771850707` | 🟢 Active |
+| 44 | **Violence District** | `93978595733734` | 🟢 Active |
+| 45 | **Volleyball** | `73956553001240` | 🟢 Active |
+| 46 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
+| 47 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
