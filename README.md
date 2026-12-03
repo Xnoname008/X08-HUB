@@ -78,11 +78,11 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 31 | **Notice** | `90568084448279` | 🟢 Active |
 | 32 | **Notoriety** | `21532277` | 🟢 Active |
 | 33 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 34 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 35 | **RIVALS** | `17625359962` | 🟢 Active |
-| 36 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 37 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 38 | **Scanner & Anomaly Monitor** | `104950695908342` | 🟢 Active |
+| 34 | **Rescan & Reset Baselines** | `104950695908342` | 🟢 Active |
+| 35 | **Revolver Arena** | `108419873026523` | 🟢 Active |
+| 36 | **RIVALS** | `17625359962` | 🟢 Active |
+| 37 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 38 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
 | 39 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
 | 40 | **Sell Lemons** | `79268393072444` | 🟢 Active |
 | 41 | **Sniper Arena** | `122446657157717` | 🟢 Active |
