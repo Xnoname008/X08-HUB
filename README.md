@@ -49,27 +49,27 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 2 | **⚠️ ANOMALI MENDEKAT!** | `70575351571626` | 🟢 Active |
 | 3 | **1 Speed Evolve** | `83569851223739` | 🟢 Active |
 | 4 | **Anime Card Collection** | `76285745979410` | 🟢 Active |
-| 5 | **Anomaly & Combat** | `104950695908342` | 🟢 Active |
-| 6 | **Arsenal** | `286090429` | 🟢 Active |
-| 7 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
-| 8 | **Auto Farm** | `120219252362013` | 🟢 Active |
-| 9 | **Basketball Duels** | `134954408729617` | 🟢 Active |
-| 10 | **BedWars** | `6872265039` | 🟢 Active |
-| 11 | **Blox Fruits** | `2753915549` | 🟢 Active |
-| 12 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
-| 13 | **Deep Fishing** | `132239307080610` | 🟢 Active |
-| 14 | **Defusal** | `79393329652220` | 🟢 Active |
-| 15 | **Demonology** | `18199615050` | 🟢 Active |
-| 16 | **Desert Detectors** | `73010525850196` | 🟢 Active |
-| 17 | **Driving Empire** | `3351674303` | 🟢 Active |
-| 18 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
-| 19 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
-| 20 | **Farm a Fish** | `91296119701853` | 🟢 Active |
-| 21 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
-| 22 | **Hook Status** | `138363592957250` | 🟢 Active |
-| 23 | **Huss Valley** | `107535308163741` | 🟢 Active |
-| 24 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
-| 25 | **Lost Currents** | `106324368467440` | 🟢 Active |
+| 5 | **Arsenal** | `286090429` | 🟢 Active |
+| 6 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
+| 7 | **Auto Farm** | `120219252362013` | 🟢 Active |
+| 8 | **Basketball Duels** | `134954408729617` | 🟢 Active |
+| 9 | **BedWars** | `6872265039` | 🟢 Active |
+| 10 | **Blox Fruits** | `2753915549` | 🟢 Active |
+| 11 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
+| 12 | **Deep Fishing** | `132239307080610` | 🟢 Active |
+| 13 | **Defusal** | `79393329652220` | 🟢 Active |
+| 14 | **Demonology** | `18199615050` | 🟢 Active |
+| 15 | **Desert Detectors** | `73010525850196` | 🟢 Active |
+| 16 | **Driving Empire** | `3351674303` | 🟢 Active |
+| 17 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
+| 18 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
+| 19 | **Farm a Fish** | `91296119701853` | 🟢 Active |
+| 20 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
+| 21 | **Hook Status** | `138363592957250` | 🟢 Active |
+| 22 | **Huss Valley** | `107535308163741` | 🟢 Active |
+| 23 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
+| 24 | **Lost Currents** | `106324368467440` | 🟢 Active |
+| 25 | **Main** | `104950695908342` | 🟢 Active |
 | 26 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
 | 27 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
 | 28 | **Movement** | `18687417158` | 🟢 Active |
