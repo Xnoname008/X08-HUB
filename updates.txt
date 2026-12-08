@@ -1,6 +1,6 @@
 VERSION : V2.7.5 (UNDETECTED & SECURE)
-DATE    : 12/5/2026
-STATUS  : Multi-CDN Online | 47 Games Supported
+DATE    : 12/8/2026
+STATUS  : Multi-CDN Online | 48 Games Supported
 
 [+] LATEST UPDATES (v2.7.5)
 • Perbaikan Fatal: Menghilangkan error `attempt to call a nil value` saat loader dijalankan dengan memindahkan coroutine Mie Gadoan dari anonymous closure menjadi method reference (`task.spawn(self.Method, self)`).
