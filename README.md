@@ -41,59 +41,67 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (49 Games)
+## 🎮 Supported Experiences (51 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
-| 1 | **+1 Venom Evolution** | `116448925875915` | 🟢 Active |
-| 2 | **⚠️ ANOMALI MENDEKAT!** | `70575351571626` | 🟢 Active |
-| 3 | **1 Speed Evolve** | `83569851223739` | 🟢 Active |
-| 4 | **Anime Card Collection** | `76285745979410` | 🟢 Active |
-| 5 | **Arsenal** | `286090429` | 🟢 Active |
-| 6 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
-| 7 | **Auto Farm** | `120219252362013` | 🟢 Active |
-| 8 | **Auto Mine** | `132715320554365` | 🟢 Active |
-| 9 | **Basketball Duels** | `134954408729617` | 🟢 Active |
-| 10 | **BedWars** | `6872265039` | 🟢 Active |
-| 11 | **Blox Fruits** | `2753915549` | 🟢 Active |
-| 12 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
-| 13 | **Chess Duels** | `89083628291452` | 🟢 Active |
-| 14 | **Deep Fishing** | `132239307080610` | 🟢 Active |
-| 15 | **Defusal** | `79393329652220` | 🟢 Active |
-| 16 | **Demonology** | `18199615050` | 🟢 Active |
-| 17 | **Desert Detectors** | `73010525850196` | 🟢 Active |
-| 18 | **Driving Empire** | `3351674303` | 🟢 Active |
-| 19 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
-| 20 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
-| 21 | **Farm a Fish** | `91296119701853` | 🟢 Active |
-| 22 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
-| 23 | **Hook Status** | `138363592957250` | 🟢 Active |
-| 24 | **Huss Valley** | `107535308163741` | 🟢 Active |
-| 25 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
-| 26 | **Lost Currents** | `106324368467440` | 🟢 Active |
-| 27 | **Main** | `104950695908342` | 🟢 Active |
-| 28 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
-| 29 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
-| 30 | **Movement** | `18687417158` | 🟢 Active |
-| 31 | **Murder Mystery 2** | `142823291` | 🟢 Active |
-| 32 | **Net a Fish** | `93898234979111` | 🟢 Active |
-| 33 | **NGOBROL** | `120454553075568` | 🟢 Active |
-| 34 | **Notice** | `90568084448279` | 🟢 Active |
-| 35 | **Notoriety** | `21532277` | 🟢 Active |
-| 36 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 37 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 38 | **RIVALS** | `17625359962` | 🟢 Active |
-| 39 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 40 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 41 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 42 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 43 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 44 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 45 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 46 | **Violence District** | `93978595733734` | 🟢 Active |
-| 47 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 48 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 49 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 1 | **
+-- -- Place ID: 80635699394381
+-- -- Architecture: Object-Oriented Programming (OOP) with Airflow UI (X08 Hub)
+-- -- Standard: Zero-Cost When Inactive, Fidelity 1:1 & Prometheus AST Compatible
+-- -- =============================================================================
+
+-- local Players = game:GetService(** | `80635699394381` | 🟢 Active |
+| 2 | **+1 Venom Evolution** | `116448925875915` | 🟢 Active |
+| 3 | **⚠️ ANOMALI MENDEKAT!** | `70575351571626` | 🟢 Active |
+| 4 | **1 Speed Evolve** | `83569851223739` | 🟢 Active |
+| 5 | **Anime Card Collection** | `76285745979410` | 🟢 Active |
+| 6 | **Arsenal** | `286090429` | 🟢 Active |
+| 7 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
+| 8 | **Auto Farm** | `120219252362013` | 🟢 Active |
+| 9 | **Auto Mine** | `132715320554365` | 🟢 Active |
+| 10 | **Basketball Duels** | `134954408729617` | 🟢 Active |
+| 11 | **BedWars** | `6872265039` | 🟢 Active |
+| 12 | **Bengkel Simulator** | `106768055167369` | 🟢 Active |
+| 13 | **Blox Fruits** | `2753915549` | 🟢 Active |
+| 14 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
+| 15 | **Chess Duels** | `89083628291452` | 🟢 Active |
+| 16 | **Deep Fishing** | `132239307080610` | 🟢 Active |
+| 17 | **Defusal** | `79393329652220` | 🟢 Active |
+| 18 | **Demonology** | `18199615050` | 🟢 Active |
+| 19 | **Desert Detectors** | `73010525850196` | 🟢 Active |
+| 20 | **Driving Empire** | `3351674303` | 🟢 Active |
+| 21 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
+| 22 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
+| 23 | **Farm a Fish** | `91296119701853` | 🟢 Active |
+| 24 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
+| 25 | **Hook Status** | `138363592957250` | 🟢 Active |
+| 26 | **Huss Valley** | `107535308163741` | 🟢 Active |
+| 27 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
+| 28 | **Lost Currents** | `106324368467440` | 🟢 Active |
+| 29 | **Main** | `104950695908342` | 🟢 Active |
+| 30 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
+| 31 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
+| 32 | **Movement** | `18687417158` | 🟢 Active |
+| 33 | **Murder Mystery 2** | `142823291` | 🟢 Active |
+| 34 | **Net a Fish** | `93898234979111` | 🟢 Active |
+| 35 | **NGOBROL** | `120454553075568` | 🟢 Active |
+| 36 | **Notice** | `90568084448279` | 🟢 Active |
+| 37 | **Notoriety** | `21532277` | 🟢 Active |
+| 38 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 39 | **Revolver Arena** | `108419873026523` | 🟢 Active |
+| 40 | **RIVALS** | `17625359962` | 🟢 Active |
+| 41 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 42 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
+| 43 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 44 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 45 | **Sniper Arena** | `122446657157717` | 🟢 Active |
+| 46 | **Survive Ideas** | `77900175935766` | 🟢 Active |
+| 47 | **Tower Slap** | `72250771850707` | 🟢 Active |
+| 48 | **Violence District** | `93978595733734` | 🟢 Active |
+| 49 | **Volleyball** | `73956553001240` | 🟢 Active |
+| 50 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
+| 51 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
@@ -102,6 +110,13 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 <!-- AUTO_CHANGELOG_START -->
 
 ## 📝 Latest Changelog & Updates
+
+### v2.7.6 — Bengkel Simulator Auto Farm Support (OOP + Airflow UI) (2026-12-24)
+- Game Baru: Dukungan skrip khusus Bengkel Simulator (Place ID 106768055167369 / Universe ID 10162918822) dengan arsitektur OOP dan Airflow UI.
+- Auto Produksi: Auto Service/Order (pilih part sesuai syarat job, mulai, lalu selesaikan), Auto Beli Part saat stok kosong, Auto Isi Rak, Auto Checkout pelanggan, Auto Unbox paket, Auto Warkop (stok + serve minuman), dan Auto Bayar Gaji Staf.
+- Auto Klaim: Daily reward, misi, chest misi, spin, stay reward (pemain baru), dan hadiah grup.
+- Keamanan Runtime: Pause saat State.busy/karakter tidak siap, teleport otomatis ke Drinks Kiosk untuk beli stok warkop lalu kembali ke garage, cooldown per aksi, batas pembelian, pembacaan atribut secara aman, dan cleanup koneksi lewat Airflow.Unloaded serta X08_CleanupEvent.
+- Registrasi GameRegistry pada loader-ori.lua untuk Place ID 106768055167369.
 
 ### v2.7.5 — Perbaikan Crash Loader & Mie Gadoan (Prometheus AST Safe) (2026-12-01)
 - Perbaikan Fatal: Menghilangkan error `attempt to call a nil value` saat loader dijalankan dengan memindahkan coroutine Mie Gadoan dari anonymous closure menjadi method reference (`task.spawn(self.Method, self)`).
