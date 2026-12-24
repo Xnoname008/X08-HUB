@@ -77,7 +77,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 24 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
 | 25 | **Hook Status** | `138363592957250` | 🟢 Active |
 | 26 | **Huss Valley** | `107535308163741` | 🟢 Active |
-| 27 | **Illegal Soccer** | `126987974021910` | 🟡 Maintenance |
+| 27 | **Illegal Soccer** | `126987974021910` | 🟢 Active |
 | 28 | **Lost Currents** | `106324368467440` | 🟢 Active |
 | 29 | **Main** | `104950695908342` | 🟢 Active |
 | 30 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
