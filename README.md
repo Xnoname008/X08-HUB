@@ -111,6 +111,15 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 ## 📝 Latest Changelog & Updates
 
+### v2.7.7 — Airflow UI Modern Overhaul, Sticky Sections, Auto-Load Fix & Loader Reliability (2026-12-26)
+- Airflow UI (Mono Default & Compact Sidebar): Tema default diubah ke Mono dengan radius standar md (6px), sidebar ramping (Header 64px, logo 22x22, title 13, tab 30px, icon 14x14, label 12, footer 20px), serta mode collapse icon-only (170px ↔ 56px) dan Compact Mode.
+- Subtabs & Collapsible Sections: Menambahkan dukungan tab:AddSubtab() dan section collapsible default tertutup (+ / -, auto-count N) dengan background Surface3 solid, border StrokeHover, garis aksen kiri, serta StickySecHeader otomatis saat scroll.
+- Fix Active Counter (● N active): Indikator status sidebar kini melacak window._toggles secara langsung dan diperbarui instan setiap toggle berubah.
+- Fix ConfigManager Auto-Load: Guard _alReady mencegah overwrite _autoload.txt saat startup; otomatis memilih config tersimpan pada Config name & Saved configs serta memperbarui _autoload.txt saat select/save/load.
+- Fix Cache Auto-Update & Single GUI (loader-ori.lua): Mengosongkan X08_REMOTE_MANIFEST saat Init(), menurunkan isFresh ke 10s, cache-busting ?t=<unix>&r=<random> untuk semua module & manifest, sapuan penuh listfiles saat PurgeAll(), Run Token singleton (X08_RUN_TOKEN), dan _x08PurgeAllHubGuis() agar maksimal hanya 1 GUI aktif.
+- Fix Auto Reconnect Default OFF: Mengubah default AutoReconnectEnabled ke false (juga pada Reset All Settings), membatalkan queue_on_teleport lama saat OFF, dan mewajibkan flag == '1' agar GUI tidak otomatis jalan saat keluar game.
+- Dokumentasi & Template: Memperbarui templates/game-template-ori.lua, .agents/rules/ui-airflow.md (§6), dan GEMINI.md (#15).
+
 ### v2.7.6 — Bengkel Simulator Auto Farm Support (OOP + Airflow UI) (2026-12-24)
 - Game Baru: Dukungan skrip khusus Bengkel Simulator (Place ID 106768055167369 / Universe ID 10162918822) dengan arsitektur OOP dan Airflow UI.
 - Auto Produksi: Auto Service/Order (pilih part sesuai syarat job, mulai, lalu selesaikan), Auto Beli Part saat stok kosong, Auto Isi Rak, Auto Checkout pelanggan, Auto Unbox paket, Auto Warkop (stok + serve minuman), dan Auto Bayar Gaji Staf.
