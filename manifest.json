@@ -1,12 +1,12 @@
 {
   "version": 4,
-  "timestamp": 1798280921,
-  "salt": "X08_SALT_9054caee2eca18f0e783e6125e8abf11",
+  "timestamp": 1798281518,
+  "salt": "X08_SALT_3cb4ece8c73a636a432d1b8f1832e8eb",
   "totalFiles": 55,
   "hashes": {
-    "loader": "a4d2e12a",
+    "loader": "e28d61ff",
     "universal": "20fd58df",
-    "airflow": "a5b10019",
+    "airflow": "fb218f2f",
     "airflow_icons": "a2b13108",
     "game_103265940798818": "acf840ff",
     "game_104950695908342": "f123cbf1",
