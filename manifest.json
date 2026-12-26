@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "timestamp": 1798272280,
-  "salt": "X08_SALT_3fa9c5d56a5d5ef35680e16e5e8ce3e6",
+  "timestamp": 1798273129,
+  "salt": "X08_SALT_15c6503abd0efb03aee6ed8c3b3cb078",
   "totalFiles": 55,
   "hashes": {
     "loader": "dc688a21",
@@ -12,7 +12,7 @@
     "game_104950695908342": "f123cbf1",
     "game_106267220422944": "af16d06a",
     "game_106324368467440": "8404a85f",
-    "game_106768055167369": "f1ea625d",
+    "game_106768055167369": "343ad727",
     "game_107535308163741": "a37cdaec",
     "game_108419873026523": "afd58fe5",
     "game_115968176356639": "dd30bd7d",
