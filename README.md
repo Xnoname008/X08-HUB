@@ -53,9 +53,9 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 -- local Players = game:GetService(** | `80635699394381` | 🟢 Active |
 | 2 | **+1 Venom Evolution** | `116448925875915` | 🟢 Active |
-| 3 | **⚠️ ANOMALI MENDEKAT!** | `70575351571626` | 🟢 Active |
-| 4 | **1 Speed Evolve** | `83569851223739` | 🟢 Active |
-| 5 | **Anime Card Collection** | `76285745979410` | 🟢 Active |
+| 3 | **1 Speed Evolve** | `83569851223739` | 🟢 Active |
+| 4 | **Anime Card Collection** | `76285745979410` | 🟢 Active |
+| 5 | **Anomaly Nearby** | `70575351571626` | 🟢 Active |
 | 6 | **Arsenal** | `286090429` | 🟢 Active |
 | 7 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
 | 8 | **Auto Farm** | `120219252362013` | 🟢 Active |
@@ -110,6 +110,13 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 <!-- AUTO_CHANGELOG_START -->
 
 ## 📝 Latest Changelog & Updates
+
+### v2.7.8 — Universal Unload Fix, English Core/Universal, Default Open Sections & Custom Notifications (2026-12-26)
+- Fix Unload Hub Freeze (Universal): Menambahkan re-entrancy guard self._unloading pada UnloadHub() dan memulihkan origAirflowDestroy di universal-main.lua untuk memutus rekursi tak berujung UnloadHub ↔ Airflow:Destroy.
+- UX Open/Close Section Universal: Menetapkan DefaultOpen = true pada section utama tiap tab Universal (Info, Combat, Movement, Visuals, Teleport, System, Quick) sementara section sekunder tetap tertutup.
+- English Default Core & Universal: Menerjemahkan seluruh teks UI, tab, section, dropdown, placeholder, dan notifikasi pada DECODE/core/src/* (ui.lua, universal-main.lua, world.lua, player.lua, waypoint.lua) ke Bahasa Inggris dan menghapus section Configuration duplikat.
+- Custom Animated Notifications: Mengganti seluruh pemanggilan StarterGui:SetCore('SendNotification') di loader-ori.lua dan 5 game script (142823291, 18199615050, 70575351571626, 76285745979410, 91296119701853) dengan sistem notifikasi kustom _G.X08_Notify (Airflow:Notify + fallback toast X08_CustomNotifyGui dengan animasi slide-in/slide-out).
+- Dokumentasi: Memperbarui .agents/rules/ui-airflow.md, GEMINI.md, templates/game-template-ori.lua, README.md, DECODE/README.md, dan ENCODE/README.md.
 
 ### v2.7.7 — Airflow UI Modern Overhaul, Sticky Sections, Auto-Load Fix & Loader Reliability (2026-12-26)
 - Airflow UI (Mono Default & Compact Sidebar): Tema default diubah ke Mono dengan radius standar md (6px), sidebar ramping (Header 64px, logo 22x22, title 13, tab 30px, icon 14x14, label 12, footer 20px), serta mode collapse icon-only (170px ↔ 56px) dan Compact Mode.
