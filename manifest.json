@@ -1,10 +1,10 @@
 {
   "version": 4,
-  "timestamp": 1798378207,
-  "salt": "X08_SALT_e545e74c1eb17871a1d74b0da5d62355",
+  "timestamp": 1798378989,
+  "salt": "X08_SALT_a47abf375d11f588994840484982b5be",
   "totalFiles": 56,
   "hashes": {
-    "loader": "2b9e6b8e",
+    "loader": "eebf0f2d",
     "universal": "4b7dd4b1",
     "airflow": "817624ce",
     "airflow_icons": "a2b13108",
@@ -49,7 +49,7 @@
     "game_79393329652220": "86c9387d",
     "game_79496881832552": "5376d2b9",
     "game_80635699394381": "8ca091cf",
-    "game_80903798759215": "4abcfdeb",
+    "game_80903798759215": "a771fe54",
     "game_83569851223739": "e93c07d9",
     "game_89083628291452": "db27c9ff",
     "game_90568084448279": "634963e6",
