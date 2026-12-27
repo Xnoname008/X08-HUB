@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (52 Games)
+## 🎮 Supported Experiences (53 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -75,34 +75,35 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 22 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
 | 23 | **Farm a Fish** | `91296119701853` | 🟢 Active |
 | 24 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
-| 25 | **Hook Status** | `138363592957250` | 🟢 Active |
-| 26 | **Huss Valley** | `107535308163741` | 🟢 Active |
-| 27 | **Illegal Soccer** | `126987974021910` | 🟢 Active |
-| 28 | **Juragan Kost** | `80903798759215` | 🟢 Active |
-| 29 | **Lost Currents** | `106324368467440` | 🟢 Active |
-| 30 | **Main** | `104950695908342` | 🟢 Active |
-| 31 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
-| 32 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
-| 33 | **Movement** | `18687417158` | 🟢 Active |
-| 34 | **Murder Mystery 2** | `142823291` | 🟢 Active |
-| 35 | **Net a Fish** | `93898234979111` | 🟢 Active |
-| 36 | **NGOBROL** | `120454553075568` | 🟢 Active |
-| 37 | **Notice** | `90568084448279` | 🟢 Active |
-| 38 | **Pentolan** | `115968176356639` | 🟢 Active |
-| 39 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 40 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 41 | **RIVALS** | `17625359962` | 🟢 Active |
-| 42 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 43 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 44 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 45 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 46 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 47 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 48 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 49 | **Violence District** | `93978595733734` | 🟢 Active |
-| 50 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 51 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 52 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 25 | **Grow an Apartment** | `120936826455871` | 🟢 Active |
+| 26 | **Hook Status** | `138363592957250` | 🟢 Active |
+| 27 | **Huss Valley** | `107535308163741` | 🟢 Active |
+| 28 | **Illegal Soccer** | `126987974021910` | 🟢 Active |
+| 29 | **Juragan Kost** | `80903798759215` | 🟢 Active |
+| 30 | **Lost Currents** | `106324368467440` | 🟢 Active |
+| 31 | **Main** | `104950695908342` | 🟢 Active |
+| 32 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
+| 33 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
+| 34 | **Movement** | `18687417158` | 🟢 Active |
+| 35 | **Murder Mystery 2** | `142823291` | 🟢 Active |
+| 36 | **Net a Fish** | `93898234979111` | 🟢 Active |
+| 37 | **NGOBROL** | `120454553075568` | 🟢 Active |
+| 38 | **Notice** | `90568084448279` | 🟢 Active |
+| 39 | **Pentolan** | `115968176356639` | 🟢 Active |
+| 40 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 41 | **Revolver Arena** | `108419873026523` | 🟢 Active |
+| 42 | **RIVALS** | `17625359962` | 🟢 Active |
+| 43 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 44 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
+| 45 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 46 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 47 | **Sniper Arena** | `122446657157717` | 🟢 Active |
+| 48 | **Survive Ideas** | `77900175935766` | 🟢 Active |
+| 49 | **Tower Slap** | `72250771850707` | 🟢 Active |
+| 50 | **Violence District** | `93978595733734` | 🟢 Active |
+| 51 | **Volleyball** | `73956553001240` | 🟢 Active |
+| 52 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
+| 53 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
@@ -111,6 +112,14 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 <!-- AUTO_CHANGELOG_START -->
 
 ## 📝 Latest Changelog & Updates
+
+### v2.7.9 — Juragan Kost Simulator, Smart Per-Game Configs, Share Config & Memory/AST Hardening (2026-12-28)
+- Game Baru — Juragan Kost Simulator (80903798759215): Menambahkan modul OOP Auto Farm + Auto Kaitun (Auto Check KTP, Auto Collect Rent + validasi uang palsu, Auto Repair, Auto Evict, Auto Clean, Auto Catch Thief, Auto Errands, Auto Hangout, Auto Phone, Smart ROI Spending, Parkir/Taman/Laundry/Party) dan mendaftarkannya ke GameRegistry loader-ori.lua.
+- Juragan Kost Event-Driven & Fix Prometheus AST: Menghapus polling State 3 detik (murni event KostChanged.OnClientEvent + backoff/cooldown per aksi), mengganti perbandingan boolean operator # (#marks == 0, #er.Packages > 0, #er.Bins > 0) yang menyebabkan Accept=0, merapikan AutoExpandFloor pada TryExpandLots(), memusatkan KAITUN_KEYS, dan membungkus setiap fase spending dengan pcall.
+- Fix RAM Leak 2GB → 6GB (Juragan Kost): Menghapus mutasi permanen self.State.Full = true dan 4 pemanggilan SyncClientUI() berulang di tengah RunFarmTick(); kini dibatasi throttle 2.0s sekali di akhir tick dan dilewati saat _G.X08_LowPowerMode aktif.
+- Airflow Smart Per-Game Config & Auto-Load Fix: Isolasi folder config ke X08Hub/configs/<PlaceId>/, helper _mkDir rekursif langsung di dalam ConfigManager (fix bug global nil aG), hapus fallback #_cfgs == 1, persistensi _autosave.txt & _autoload.txt per game, non-destructive merge pada SaveConfig(), pengecualian tab Universal saat auto-save, dan deferred auto-hydration (_pendingFlags + _hydrateFlag) untuk semua game dan Universal/Core.
+- Airflow Cross-Device Share Config & Sidebar Pin: Menambahkan ExportConfig() & ImportConfig() berformat X08:<base64> (validasi PlaceId, clipboard copy, zero backend) di Settings -> System -> Configuration, serta memin tab Settings di posisi paling bawah sidebar (LayoutOrder = 999999).
+- Loader Hardening & Quick Low Graphics: Mengganti seluruh getClock dengan getSafeClock di helper checksum/RC4 untuk mencegah arithmetic (sub) on nil and number, guard type(g) == 'table' pada X08_SERVER_TIME_OFFSET, upgrade tombol Quick Low Graphics (One-Shot) (QualityLevel Level01, GlobalShadows, FogEnd, PostEffect, Terrain, SmoothPlastic, Beam/Light), dan pembersihan _frameSteps/_toggles/_toasts/_pendingFlags/_inputListeners + collectgarbage step di Window:Destroy().
 
 ### v2.7.8 — Universal Unload Fix, English Core/Universal, Default Open Sections & Custom Notifications (2026-12-26)
 - Fix Unload Hub Freeze (Universal): Menambahkan re-entrancy guard self._unloading pada UnloadHub() dan memulihkan origAirflowDestroy di universal-main.lua untuk memutus rekursi tak berujung UnloadHub ↔ Airflow:Destroy.
