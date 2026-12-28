@@ -113,6 +113,13 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 ## 📝 Latest Changelog & Updates
 
+### v2.8.2 — Auto-Update Manifest Fix, Quick Search Jump-to-Feature, Header Search Icon & Concise Logs (2026-12-29)
+- Fix Auto-Update Cache (loader-ori.lua): Memperbaiki false-positive pada SyncWithServer() karena pengecekan substring '404' menolak manifest.json yang berisi hash Adler-32 '8404a85f'; kini memakai pengecekan spesifik '404: Not Found' dan 'SECURITY FAILURE' agar cache otomatis ter-update tanpa klik manual.
+- Home Tab & Log Ringkas (loader-ori.lua): Memperbaiki Executor (membaca return ke-2 pcall(identifyexecutor)), mengambil nama game resmi via MarketplaceService:GetProductInfo().Name (tanpa closure berlebih), memperbarui versi ke v2.8.1+, serta meringkas log console startup menjadi 1 baris.
+- Universal Deduplication & AST Fix (DECODE/core/src/ui.lua): Melewati section duplikat X08 Hub / Welcome saat HomeTab sudah ada dan mengganti judul tab Info & Profile → Profile; mengekstrak helper OOP reusable UIManager:Subtab(tab, name) agar universal-ori.lua lolos WeAreDevs API (HTTP 200).
+- Airflow UI QuickSearch & Hover Fix (Source.luau & main.lua): Menambahkan tombol QuickSearchBtn (ikon Lucide 'search') di header atas, memperbaiki TweenService ImageColor3 pada Frame ikon dengan mengambil child ImageLabel, serta meng-upgrade ToggleQuickSearch() (jumpToCtrl) agar langsung pindah tab & subtab, membuka section tertutup, scroll tepat ke fitur, dan menyorot border Accent 1.1s.
+- Build Minify 1 Baris (scripts/build.js): Mengubah join('\n') menjadi join(' ') saat me-minify DECODE/modules/airflow/main.lua ke ENCODE/modules/airflow/main.lua.
+
 ### v2.8.1 — Airflow UI 6-Feature Upgrade & Beautify, Universal Subtabs, Linter, AST Cleanup & Loader Polish (2026-12-29)
 - Airflow UI Panel (Source.luau & main.lua): Memperbaiki default theme mismatch (Theme = Mono), menambahkan 6 fitur baru — Global Quick Search (Ctrl+K), filter chip 'Active', tombol '± All' (expand/collapse semua section), drag resize handle sudut kanan bawah, mini notification history (capped 25 entri + GetNotifyLog/ClearNotifyLog), dan Window:ResetTab(tabName) — serta merapikan kode menjadi multi-line berindentasi (3.574 baris, identik di Source.luau & main.lua).
 - Build Minify Airflow (scripts/build.js): Otomatis me-minify DECODE/modules/airflow/main.lua ke ENCODE/modules/airflow/main.lua saat build agar tetap ringan & cepat diunduh CDN (WeAreDevs API menolak AST main.lua dengan HTTP 400).
