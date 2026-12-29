@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (54 Games)
+## 🎮 Supported Experiences (27 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -52,59 +52,32 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 -- -- =============================================================================
 
 -- local Players = game:GetService(** | `80635699394381` | 🟢 Active |
-| 2 | **+1 Venom Evolution** | `116448925875915` | 🟢 Active |
-| 3 | **1 Speed Evolve** | `83569851223739` | 🟢 Active |
-| 4 | **Anime Card Collection** | `76285745979410` | 🟢 Active |
-| 5 | **Anomaly Nearby** | `70575351571626` | 🟢 Active |
-| 6 | **Arsenal** | `286090429` | 🟢 Active |
-| 7 | **Auto Equip Bait** | `98502499119821` | 🟢 Active |
-| 8 | **Auto Farm** | `120219252362013` | 🟢 Active |
-| 9 | **Auto Mine** | `132715320554365` | 🟢 Active |
-| 10 | **Basketball Duels** | `134954408729617` | 🟢 Active |
-| 11 | **BedWars** | `6872265039` | 🟢 Active |
-| 12 | **Bengkel Simulator** | `106768055167369` | 🟢 Active |
-| 13 | **Blox Fruits** | `2753915549` | 🟢 Active |
-| 14 | **Cast a Magnet** | `103265940798818` | 🟢 Active |
-| 15 | **Chess Duels** | `89083628291452` | 🟢 Active |
-| 16 | **Deep Fishing** | `132239307080610` | 🟢 Active |
-| 17 | **Defusal** | `79393329652220` | 🟢 Active |
-| 18 | **Demonology** | `18199615050` | 🟢 Active |
-| 19 | **Desert Detectors** | `73010525850196` | 🟢 Active |
-| 20 | **Driving Empire** | `3351674303` | 🟢 Active |
-| 21 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
-| 22 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
-| 23 | **Farm a Fish** | `91296119701853` | 🟢 Active |
-| 24 | **Fatal Baboons** | `93660722909304` | 🟢 Active |
-| 25 | **Grow an Apartment** | `120936826455871` | 🟢 Active |
-| 26 | **Hook Status** | `138363592957250` | 🟢 Active |
-| 27 | **Huss Valley** | `107535308163741` | 🟢 Active |
-| 28 | **Illegal Soccer** | `126987974021910` | 🟢 Active |
-| 29 | **Juragan Kost** | `80903798759215` | 🟢 Active |
-| 30 | **Lost Currents** | `106324368467440` | 🟢 Active |
-| 31 | **Main** | `104950695908342` | 🟢 Active |
-| 32 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
-| 33 | **Minesweeper Solver** | `7871169780` | 🟢 Active |
-| 34 | **Movement** | `18687417158` | 🟢 Active |
-| 35 | **Murder Mystery 2** | `142823291` | 🟢 Active |
-| 36 | **Net a Fish** | `93898234979111` | 🟢 Active |
-| 37 | **NGOBROL** | `120454553075568` | 🟢 Active |
-| 38 | **Notice** | `90568084448279` | 🟢 Active |
-| 39 | **Ojol Life Simulator** | `108300041026770` | 🟢 Active |
-| 40 | **Pentolan** | `115968176356639` | 🟢 Active |
-| 41 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 42 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 43 | **RIVALS** | `17625359962` | 🟢 Active |
-| 44 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 45 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 46 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 47 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 48 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 49 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 50 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 51 | **Violence District** | `93978595733734` | 🟢 Active |
-| 52 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 53 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 54 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 2 | **Auto Mine** | `132715320554365` | 🟢 Active |
+| 3 | **Bajaj Simulator** | `97864461343730` | 🟢 Active |
+| 4 | **Basketball Duels** | `134954408729617` | 🟢 Active |
+| 5 | **Bengkel Simulator** | `106768055167369` | 🟢 Active |
+| 6 | **Chess Duels** | `89083628291452` | 🟢 Active |
+| 7 | **Demonology** | `18199615050` | 🟢 Active |
+| 8 | **Desert Detectors** | `73010525850196` | 🟢 Active |
+| 9 | **Dueling Grounds** | `94217045453265` | 🟢 Active |
+| 10 | **Eat Ice Cream** | `74316683163991` | 🟢 Active |
+| 11 | **Farm a Fish** | `91296119701853` | 🟢 Active |
+| 12 | **Grow an Apartment** | `120936826455871` | 🟢 Active |
+| 13 | **Illegal Soccer** | `126987974021910` | 🟢 Active |
+| 14 | **Juragan Kost** | `80903798759215` | 🟢 Active |
+| 15 | **Main** | `104950695908342` | 🟢 Active |
+| 16 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
+| 17 | **Murder Mystery 2** | `142823291` | 🟢 Active |
+| 18 | **Net a Fish** | `93898234979111` | 🟢 Active |
+| 19 | **NGOBROL** | `120454553075568` | 🟢 Active |
+| 20 | **Ojol Life Simulator** | `108300041026770` | 🟢 Active |
+| 21 | **Pentolan** | `115968176356639` | 🟢 Active |
+| 22 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 23 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 24 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 25 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 26 | **Violence District** | `93978595733734` | 🟢 Active |
+| 27 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
