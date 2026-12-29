@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (53 Games)
+## 🎮 Supported Experiences (54 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -89,21 +89,22 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 36 | **Net a Fish** | `93898234979111` | 🟢 Active |
 | 37 | **NGOBROL** | `120454553075568` | 🟢 Active |
 | 38 | **Notice** | `90568084448279` | 🟢 Active |
-| 39 | **Pentolan** | `115968176356639` | 🟢 Active |
-| 40 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 41 | **Revolver Arena** | `108419873026523` | 🟢 Active |
-| 42 | **RIVALS** | `17625359962` | 🟢 Active |
-| 43 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 44 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
-| 45 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 46 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 47 | **Sniper Arena** | `122446657157717` | 🟢 Active |
-| 48 | **Survive Ideas** | `77900175935766` | 🟢 Active |
-| 49 | **Tower Slap** | `72250771850707` | 🟢 Active |
-| 50 | **Violence District** | `93978595733734` | 🟢 Active |
-| 51 | **Volleyball** | `73956553001240` | 🟢 Active |
-| 52 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
-| 53 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 39 | **Ojol Life Simulator** | `108300041026770` | 🟢 Active |
+| 40 | **Pentolan** | `115968176356639` | 🟢 Active |
+| 41 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 42 | **Revolver Arena** | `108419873026523` | 🟢 Active |
+| 43 | **RIVALS** | `17625359962` | 🟢 Active |
+| 44 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 45 | **Save the Krusty Krab** | `129332901430212` | 🟢 Active |
+| 46 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 47 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 48 | **Sniper Arena** | `122446657157717` | 🟢 Active |
+| 49 | **Survive Ideas** | `77900175935766` | 🟢 Active |
+| 50 | **Tower Slap** | `72250771850707` | 🟢 Active |
+| 51 | **Violence District** | `93978595733734` | 🟢 Active |
+| 52 | **Volleyball** | `73956553001240` | 🟢 Active |
+| 53 | **Volleyball Main** | `94450914651792` | 🟡 Maintenance |
+| 54 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
