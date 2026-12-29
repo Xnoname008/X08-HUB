@@ -87,6 +87,11 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 ## 📝 Latest Changelog & Updates
 
+### v2.8.3 — Bajaj Simulator Kaitun & Copet AI, Custom Toast Fix, Repo Cleanup & Low-Memory Optimization (2026-12-29)
+- Game Baru — Bajaj Simulator (97864461343730): Menambahkan modul OOP Auto Kaitun lengkap (Auto Spawn & Duduk, Auto Cari & Tawar NPC pintar termasuk Turis/Sultan/Kakek, Auto Online & Terima semua Order App & Langganan/Telp STOP, Auto Jemput & Antar BSTujuan dengan Sky-Hop anti-nabrak bangunan, Auto Jawab Obrolan +Tip, Auto Kejar Maling/Copet & Kembalikan Dompet + Jalan Banjir, Auto Jaga Buff Warung, Auto Terima Kernet, Auto Pindah Kota, Auto Beli/Upgrade Bajaj, Auto Klaim Misi).
+- Bajaj Simulator Anti-Lag & Low Client Memory: Memperbaiki error console 'Sit : This Seat is occupied', men-throttle RequestStreamAroundAsync (>180 studs, cooldown 2.5s) agar RAM client tidak melonjak ke ~3.9GB, menambahkan cache part Bajaj & weak-key prompt cache, loop watchdog self-healing, serta menghapus fitur Smart AFK / Black Overlay dari script game baru & Aturan #16-#17 (.agents/AGENTS.md).
+- Fix Custom Toast & Loader AST (loader-ori.lua): Memperbaiki tinggi notifikasi custom _x08ShowCustomToast (1066px → 47px), memperbaiki kompatibilitas WeAreDevs AST pada getScriptIdByAlias, dan membersihkan 28 game script usang dari GameRegistry, DECODE/, dan ENCODE/ (tersisa 27 game aktif).
+
 ### v2.8.2 — Auto-Update Manifest Fix, Quick Search Jump-to-Feature, Header Search Icon & Concise Logs (2026-12-29)
 - Fix Auto-Update Cache (loader-ori.lua): Memperbaiki false-positive pada SyncWithServer() karena pengecekan substring '404' menolak manifest.json yang berisi hash Adler-32 '8404a85f'; kini memakai pengecekan spesifik '404: Not Found' dan 'SECURITY FAILURE' agar cache otomatis ter-update tanpa klik manual.
 - Home Tab & Log Ringkas (loader-ori.lua): Memperbaiki Executor (membaca return ke-2 pcall(identifyexecutor)), mengambil nama game resmi via MarketplaceService:GetProductInfo().Name (tanpa closure berlebih), memperbarui versi ke v2.8.1+, serta meringkas log console startup menjadi 1 baris.
