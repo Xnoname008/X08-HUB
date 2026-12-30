@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (28 Games)
+## 🎮 Supported Experiences (29 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -79,6 +79,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 26 | **Velo** | `140143617091915` | 🟢 Active |
 | 27 | **Violence District** | `93978595733734` | 🟢 Active |
 | 28 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 29 | **Warung Madura** | `96009840368144` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
