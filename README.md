@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (27 Games)
+## 🎮 Supported Experiences (28 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -76,8 +76,9 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 23 | **Run A Farm** | `79496881832552` | 🟢 Active |
 | 24 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
 | 25 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 26 | **Violence District** | `93978595733734` | 🟢 Active |
-| 27 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 26 | **Velo** | `140143617091915` | 🟢 Active |
+| 27 | **Violence District** | `93978595733734` | 🟢 Active |
+| 28 | **Warnetopia** | `106267220422944` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
@@ -88,6 +89,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 ## 📝 Latest Changelog & Updates
 
 ### v2.8.3 — Bajaj Simulator Kaitun & Copet AI, Custom Toast Fix, Repo Cleanup & Low-Memory Optimization (2026-12-29)
+- Game Baru — Velo [Release] (140143617091915): Menambahkan modul OOP Auto Kaitun lengkap (Auto Join Race, Auto Vote Track Tercepat, Auto Drive & Steer mengikuti Course.sample, Auto Claim Quests, Auto Daily & Spin Wheel, serta Auto Beli & Pakai Sepeda terbaik).
 - Game Baru — Bajaj Simulator (97864461343730): Menambahkan modul OOP Auto Kaitun lengkap (Auto Spawn & Duduk, Auto Cari & Tawar NPC pintar termasuk Turis/Sultan/Kakek, Auto Online & Terima semua Order App & Langganan/Telp STOP, Auto Jemput & Antar BSTujuan dengan Sky-Hop anti-nabrak bangunan, Auto Jawab Obrolan +Tip, Auto Kejar Maling/Copet & Kembalikan Dompet + Jalan Banjir, Auto Jaga Buff Warung, Auto Terima Kernet, Auto Pindah Kota, Auto Beli/Upgrade Bajaj, Auto Klaim Misi).
 - Bajaj Simulator Anti-Lag & Low Client Memory: Memperbaiki error console 'Sit : This Seat is occupied', men-throttle RequestStreamAroundAsync (>180 studs, cooldown 2.5s) agar RAM client tidak melonjak ke ~3.9GB, menambahkan cache part Bajaj & weak-key prompt cache, loop watchdog self-healing, serta menghapus fitur Smart AFK / Black Overlay dari script game baru & Aturan #16-#17 (.agents/AGENTS.md).
 - Fix Custom Toast & Loader AST (loader-ori.lua): Memperbaiki tinggi notifikasi custom _x08ShowCustomToast (1066px → 47px), memperbaiki kompatibilitas WeAreDevs AST pada getScriptIdByAlias, dan membersihkan 28 game script usang dari GameRegistry, DECODE/, dan ENCODE/ (tersisa 27 game aktif).
