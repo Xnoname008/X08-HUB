@@ -1,8 +1,8 @@
 {
   "version": 4,
   "appVersion": "v2.8.3",
-  "timestamp": 1798636392,
-  "salt": "X08_SALT_1c93d63d3a8b5c41946b49e0495514f1",
+  "timestamp": 1798636531,
+  "salt": "X08_SALT_6215668baa5322bd1e6efa7327776751",
   "totalFiles": 33,
   "hashes": {
     "loader": "4c7d1202",
