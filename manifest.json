@@ -1,8 +1,8 @@
 {
   "version": 4,
   "appVersion": "v2.8.5",
-  "timestamp": 1798818102,
-  "salt": "X08_SALT_587770cdf972457d4d71d79a0aa020c0",
+  "timestamp": 1798818379,
+  "salt": "X08_SALT_a882ad22d12ca947dbec753c51e197b8",
   "totalFiles": 34,
   "hashes": {
     "loader": "ffd6acbf",
@@ -17,7 +17,7 @@
     "game_120454553075568": "02e05655",
     "game_120936826455871": "cce673f9",
     "game_121868512253414": "79bb8326",
-    "game_124885349108814": "958a2e5e",
+    "game_124885349108814": "96abc03b",
     "game_125866884667103": "f93b7149",
     "game_126987974021910": "a9a174ff",
     "game_132715320554365": "b3aace84",
