@@ -41,7 +41,7 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 
 <!-- AUTO_GAMES_START -->
 
-## 🎮 Supported Experiences (29 Games)
+## 🎮 Supported Experiences (30 Games)
 
 | No | Game Title | Place ID | Status |
 |:---|:---|:---|:---|
@@ -68,18 +68,19 @@ loadstring(game:HttpGet("https://cdn.statically.io/gh/Xnoname008/X08-HUB/main/lo
 | 15 | **Main** | `104950695908342` | 🟢 Active |
 | 16 | **Mie Gadoan** | `137277501859604` | 🟢 Active |
 | 17 | **Murder Mystery 2** | `142823291` | 🟢 Active |
-| 18 | **Net a Fish** | `93898234979111` | 🟢 Active |
-| 19 | **NGOBROL** | `120454553075568` | 🟢 Active |
-| 20 | **Ojol Life Simulator** | `108300041026770` | 🟢 Active |
-| 21 | **Pentolan** | `115968176356639` | 🟢 Active |
-| 22 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
-| 23 | **Run A Farm** | `79496881832552` | 🟢 Active |
-| 24 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
-| 25 | **Sell Lemons** | `79268393072444` | 🟢 Active |
-| 26 | **Velo** | `140143617091915` | 🟢 Active |
-| 27 | **Violence District** | `93978595733734` | 🟢 Active |
-| 28 | **Warnetopia** | `106267220422944` | 🟢 Active |
-| 29 | **Warung Madura** | `96009840368144` | 🟢 Active |
+| 18 | **My Ramen** | `124885349108814` | 🟢 Active |
+| 19 | **Net a Fish** | `93898234979111` | 🟢 Active |
+| 20 | **NGOBROL** | `120454553075568` | 🟢 Active |
+| 21 | **Ojol Life Simulator** | `108300041026770` | 🟢 Active |
+| 22 | **Pentolan** | `115968176356639` | 🟢 Active |
+| 23 | **Ragdoll Physics** | `121868512253414` | 🟢 Active |
+| 24 | **Run A Farm** | `79496881832552` | 🟢 Active |
+| 25 | **Sell a Million Sushi** | `125866884667103` | 🟢 Active |
+| 26 | **Sell Lemons** | `79268393072444` | 🟢 Active |
+| 27 | **Velo** | `140143617091915` | 🟢 Active |
+| 28 | **Violence District** | `93978595733734` | 🟢 Active |
+| 29 | **Warnetopia** | `106267220422944` | 🟢 Active |
+| 30 | **Warung Madura** | `96009840368144` | 🟢 Active |
 
 <!-- AUTO_GAMES_END -->
 
