@@ -1,12 +1,12 @@
 {
   "version": 4,
   "appVersion": "v2.8.5",
-  "timestamp": 1798892130,
-  "salt": "X08_SALT_8cfcd89f1e2198541f0d70c1cb829b04",
+  "timestamp": 1798892623,
+  "salt": "X08_SALT_200462576eb98b4576d9c58ebc2a4c83",
   "totalFiles": 34,
   "hashes": {
     "loader": "fe90385a",
-    "universal": "72cafed9",
+    "universal": "dff9d6b7",
     "airflow": "90d1a0d7",
     "airflow_icons": "a2b13108",
     "game_104950695908342": "5776c01e",
